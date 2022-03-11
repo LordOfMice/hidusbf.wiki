@@ -7,12 +7,12 @@ https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/
 Setup error #577, Secure Boot and driver signing:
 https://github.com/LordOfMice/hidusbf/issues/16
 
-How to load hidusbf with Secure Boot on:
+How to load hidusbf with Secure Boot on (simple version):
 https://github.com/LordOfMice/hidusbf/issues/132
 
 Setup error #193 and some OS options preventing hidusbf loading:
 https://github.com/LordOfMice/hidusbf/issues/54
 
-Anti-viruses:
+Antiviruses:
 https://github.com/LordOfMice/hidusbf/issues/25
 
