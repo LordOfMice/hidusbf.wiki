@@ -15,7 +15,7 @@ https://github.com/LordOfMice/hidusbf/issues/54
 
 Antiviruses:
 https://github.com/LordOfMice/hidusbf/issues/25
-and if some AV (you are using) complains about any HIDUSBF part - don't forget about virustotal.com:
+and if some AV (you are using) whines about any HIDUSBF part - don't forget about virustotal.com:
 https://github.com/LordOfMice/hidusbf/issues/76
 https://github.com/LordOfMice/hidusbf/issues/157
 
