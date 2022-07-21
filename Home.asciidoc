@@ -1,6 +1,6 @@
 Some issues and questions you can have:
 
-What is hidusbfp.zip and when I should use it:
+What is hidusbfN.zip and when I should use it:
 https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/
 (the end (P.S.) of the first post)
 
