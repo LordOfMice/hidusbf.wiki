@@ -19,4 +19,5 @@ and if some AV (you are using) whines about any HIDUSBF part - don't forget abou
 https://github.com/LordOfMice/hidusbf/issues/76
 https://github.com/LordOfMice/hidusbf/issues/157
 
-
+How to check automatically that hidusbf is working:
+https://github.com/LordOfMice/hidusbf/issues/38
