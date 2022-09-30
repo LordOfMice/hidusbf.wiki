@@ -10,7 +10,7 @@ https://github.com/LordOfMice/hidusbf/issues/16
 How to load hidusbf with Secure Boot on (simple version):
 https://github.com/LordOfMice/hidusbf/issues/132
 
-Setup error #193 and some OS options preventing hidusbf loading:
+Setup error #193 and some OS options (Memory Integrity) preventing hidusbf loading:
 https://github.com/LordOfMice/hidusbf/issues/54
 
 Antiviruses:
