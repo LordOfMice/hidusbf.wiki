@@ -21,3 +21,6 @@ https://github.com/LordOfMice/hidusbf/issues/157
 
 How to check automatically that hidusbf is working:
 https://github.com/LordOfMice/hidusbf/issues/38
+
+Higher CPU consuming after overclocking or some anomalies in software behavior:
+https://github.com/LordOfMice/hidusbf/issues/201
