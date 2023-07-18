@@ -4,6 +4,9 @@ What is hidusbfN.zip and when I should use it:
 https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/
 (the end (P.S.) of the first post)
 
+How could I help to make this software better:
+https://github.com/LordOfMice/hidusbf/issues/16#issuecomment-883918974
+
 Setup error #577, Secure Boot and driver signing:
 https://github.com/LordOfMice/hidusbf/issues/16
 
@@ -31,3 +34,4 @@ https://github.com/LordOfMice/hidusbf/issues/82
 https://github.com/LordOfMice/hidusbf/issues/136
 https://github.com/LordOfMice/hidusbf/issues/170
 https://github.com/LordOfMice/hidusbf/issues/238
+
