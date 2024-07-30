@@ -25,17 +25,17 @@ https://github.com/LordOfMice/hidusbf/issues/238
 Installing HIDUSBF Service and Error 1060:
 https://github.com/LordOfMice/hidusbf/issues/301
 
-[Non actual currently]
+(Non actual currently)
 What is hidusbfN.zip and when I should use it:
 https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/
 (the end (P.S.) of the first post)
 
-[Non actual currently]
+(Non actual currently)
 Setup error #577, Secure Boot and driver signing:
 https://github.com/LordOfMice/hidusbf/issues/16
 and how could I help to make this software better:
 https://github.com/LordOfMice/hidusbf/issues/16#issuecomment-883918974
 
-[Non actual currently]
+(Non actual currently)
 How to load hidusbf with Secure Boot on (simple version):
 https://github.com/LordOfMice/hidusbf/issues/132
