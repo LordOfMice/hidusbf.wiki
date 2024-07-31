@@ -15,6 +15,9 @@ https://github.com/LordOfMice/hidusbf/issues/38
 Higher CPU consuming or some anomalies in software behavior after overclocking:
 https://github.com/LordOfMice/hidusbf/issues/201
 
+(Narrowing previous) Game Input Engines and high polling rates:
+https://github.com/LordOfMice/hidusbf/issues/311
+
 Overclocking suddenly stops after a while (UNSOLVED, some hardware problem(s) with high probability):
 https://github.com/LordOfMice/hidusbf/issues/78
 https://github.com/LordOfMice/hidusbf/issues/82
@@ -24,6 +27,7 @@ https://github.com/LordOfMice/hidusbf/issues/238
 
 Installing HIDUSBF Service and Error 1060:
 https://github.com/LordOfMice/hidusbf/issues/301
+
 
 (Non actual currently)
 What is hidusbfN.zip and when I should use it:
