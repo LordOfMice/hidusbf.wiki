@@ -30,6 +30,8 @@ https://github.com/LordOfMice/hidusbf/issues/238
 Installing HIDUSBF Service and Error 1060:
 https://github.com/LordOfMice/hidusbf/issues/301
 
+The reference example how not to ask questions here:
+https://github.com/LordOfMice/hidusbf/issues/381
 
 (Non actual currently)
 What is hidusbfN.zip and when I should use it:
