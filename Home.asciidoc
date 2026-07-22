@@ -33,6 +33,9 @@ https://github.com/LordOfMice/hidusbf/issues/301
 The reference example how not to ask questions here:
 https://github.com/LordOfMice/hidusbf/issues/381
 
+How can I use HIDUSBF in my own project:
+https://github.com/LordOfMice/hidusbf/issues/407
+
 (Non actual currently)
 What is hidusbfN.zip and when I should use it:
 https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/
