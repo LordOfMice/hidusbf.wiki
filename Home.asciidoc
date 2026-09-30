@@ -39,6 +39,9 @@ https://github.com/LordOfMice/hidusbf/issues/407
 Problems persist after uninstalling HIDUSBF:
 https://github.com/LordOfMice/hidusbf/issues/410
 
+Lowering polling rate of High-Speed USB device below 250 Hz (and some test is waiting still):
+https://github.com/LordOfMice/hidusbf/issues/300
+
 (Non actual currently)
 What is hidusbfN.zip and when I should use it:
 https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/
